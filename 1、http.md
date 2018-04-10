@@ -4,6 +4,14 @@ HTTP之请求消息Request
    请求行、请求头部、空行和请求数据四个部分组成。
 
 (1)Get请求例子
+
+GET /562f25980001b1b106000338.jpg HTTP/1.1
+Host    img.mukewang.com
+User-Agent    Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/51.0.2704.106 Safari/537.36
+Accept    image/webp,image/*,*/*;q=0.8
+Referer    http://www.imooc.com/
+Accept-Encoding    gzip, deflate, sdch
+Accept-Language    zh-CN,zh;q=0.8
  
  第一部分：请求行，用来说明请求类型,要访问的资源以及所使用的HTTP版本.
 GET说明请求类型为GET,[/562f25980001b1b106000338.jpg]为要访问的资源，该行的最后一部分说明使用的是HTTP1.1版本。  
@@ -19,12 +27,32 @@ GET说明请求类型为GET,[/562f25980001b1b106000338.jpg]为要访问的资源
 
 (2)POST请求例子
 
+POST / HTTP1.1
+Host:www.wrox.com
+User-Agent:Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1; SV1; .NET CLR 2.0.50727; .NET CLR 3.0.04506.648; .NET CLR 3.5.21022)
+Content-Type:application/x-www-form-urlencoded
+Content-Length:40
+Connection: Keep-Alive
+
+name=Professional%20Ajax&publisher=Wiley
+
 第一部分：请求行，第一行明了是post请求，以及http1.1版本。
 第二部分：请求头部，第二行至第六行。
 第三部分：空行，第七行的空行。
 第四部分：请求数据，第八行。
 
 HTTP之响应消息Response
+
+HTTP/1.1 200 OK
+Date: Fri, 22 May 2009 06:07:21 GMT
+Content-Type: text/html; charset=UTF-8
+
+<html>
+      <head></head>
+      <body>
+            <!--body goes here-->
+      </body>
+</html>
 
 一般情况下，服务器接收并处理客户端发过来的请求后会返回一个HTTP的响应消息。
 
